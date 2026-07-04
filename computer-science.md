@@ -69,6 +69,10 @@ A curated collection of free, open-source educational resources for computer sci
 - [Refactoring Guru](https://refactoring.guru/) - Interactive tutorials and explanations of design patterns and refactoring techniques.  
 - [Roadmap.sh](https://roadmap.sh/) - Visual roadmaps and guides for learning software development, DevOps, and related skills.  
 
+### Campus & Student Guides
+- [Freshie Guide](https://guide.stimmie.dev/) - Open-source handbooks for incoming UPLB freshmen (enrollment, dorms, orgs). ([Source](https://github.com/smmariquit/freshie-guide))
+- [Room TBA](https://room-tba.uplbtools.me/) - Open-source UPLB campus room and class schedule finder with map directions. ([Source](https://github.com/uplbtools/room-tba))
+
 ## Additional CS Resources
 
 - [PracticeProblems.org](https://www.practiceproblems.org/) - A comprehensive compilation of practice problems with video solutions across multiple subjects including computer science
