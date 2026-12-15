@@ -53,7 +53,7 @@ A curated collection of free, open-source educational resources for computer sci
 - [Computer Science Field Guide](https://www.csfieldguide.org.nz/) - Free online textbook for high school computer science
 - [Nand2Tetris](https://www.nand2tetris.org/) - Build a modern computer system from logic gates all the way up to a full operating system.  
 - [Teach Yourself Computer Science](https://teachyourselfcs.com/) - A self-study guide that recommends the best free resources and textbooks in core CS subjects.  
-
+- [AP Five](https://apfive.com) - Free AP Computer Science A and Principles practice questions with instant feedback, no sign-up required.
 
 ## Software Engineering
 
