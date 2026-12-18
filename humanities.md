@@ -54,6 +54,7 @@ A curated collection of free, open-source educational resources for humanities s
 - [Duolingo](https://www.duolingo.com/) - Free language learning platform with gamified lessons
 - [Memrise](https://www.memrise.com/) - Free language learning using memory techniques
 - [BBC Languages](https://www.bbc.co.uk/languages/) - Free language learning resources from the BBC
+- [Japanese Tea Kanji Anki Deck](https://github.com/carrabre/japanese-tea-kanji-anki) - Open-source 91-card Anki deck (`.apkg`) and CC BY 4.0 CSV/JSON dataset for learning real-world Japanese packaging kanji
 
 ### Classical Languages
 - [Perseus Digital Library](https://www.perseus.tufts.edu/) - Free access to classical texts and translations
